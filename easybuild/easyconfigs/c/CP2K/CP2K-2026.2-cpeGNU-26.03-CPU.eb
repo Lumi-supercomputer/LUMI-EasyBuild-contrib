@@ -11,7 +11,7 @@ easyblock = 'CMakeMake'
 # Dependencies from the central stack
 local_GSL_version =          '2.8'           # https://ftp.gnu.org/gnu/gsl/
 # Dependencies from the user-installable recipes
-local_ELPA_version =         '2026.02.002'   # Moved to contrib
+local_ELPA_version =         '2025.06.001'   # Moved to contrib
 local_Libint_CP2K_version  = '2.13.1'        # Not always the newest as CP2K testers use an even older version...
 local_libvori_version =      '220621'        # https://brehm-research.de/libvori.php
 local_libxc7_version =       '7.0.0'         # https://gitlab.com/libxc/libxc/-/releases

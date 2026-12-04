@@ -1,7 +1,7 @@
 #
 easyblock = 'CMakeMake'
 
-local_Boost_version =        '1.90.0'        # https://www.boost.org/
+local_Boost_version =        '1.90.0'        # https://www.boost.org/ - 1.92 gives issues with cpeCray.
 
 local_CGAL_5_version =       '5.6.3'         # https://www.cgal.org/
 

@@ -3,7 +3,7 @@
 #DOC This version works the way one would expect for version 7, with the control of the
 #DOC enforcement of the Fermi hole curvature done by the XC_FLAGS_ENFORCE_FHC flag at runtime.
 
-local_Perl_version =         '5.42.0'        # https://www.perl.org/get.html
+local_Perl_version =         '5.44.0'        # https://www.perl.org/get.html
 
 easyblock = 'CMakeMake'
 

@@ -4,10 +4,10 @@
 easyblock = 'CMakeMake'
 
 local_JasPer_version =       '4.2.9'         # https://github.com/jasper-software/jasper/releases
-local_libaec_version =       '1.1.7'         # https://github.com/Deutsches-Klimarechenzentrum/libaec/releases
-local_libjpegturbo_version = '3.2.0'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
+local_libaec_version =       '1.1.8'         # https://github.com/Deutsches-Klimarechenzentrum/libaec/releases
+local_libjpegturbo_version = '3.2.1'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
 local_OpenJPEG_version =     '2.5.4'         # https://github.com/uclouvain/openjpeg/releases
-local_libpng_version =       '1.6.58'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
+local_libpng_version =       '1.6.59'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
 
 local_ecCodes_version =      '2.48.0'        # https://confluence.ecmwf.int/display/ECC/Releases
 

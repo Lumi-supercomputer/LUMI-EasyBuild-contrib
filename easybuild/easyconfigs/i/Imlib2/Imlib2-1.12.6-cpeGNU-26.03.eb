@@ -1,9 +1,9 @@
 easyblock = 'ConfigureMake'
 
 local_giflib_version =       '6.1.3'         # https://sourceforge.net/projects/giflib/files/
-local_libheif_version =      '1.23.1'        # https://github.com/strukturag/libheif/releases
-local_libjpegturbo_version = '3.2.0'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
-local_libpng_version =       '1.6.58'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
+local_libheif_version =      '1.23.7'        # https://github.com/strukturag/libheif/releases
+local_libjpegturbo_version = '3.2.1'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
+local_libpng_version =       '1.6.59'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
 local_libtiff_version =      '4.7.2'         # https://download.osgeo.org/libtiff/
 local_libwebp_version =      '1.6.0'         # https://github.com/webmproject/libwebp/releases
 

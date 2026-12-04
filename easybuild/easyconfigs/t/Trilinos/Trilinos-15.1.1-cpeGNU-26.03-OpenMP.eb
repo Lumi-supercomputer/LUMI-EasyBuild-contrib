@@ -3,10 +3,10 @@
 easyblock = 'CMakeMake'
 
 # Central software stack packages
-local_Boost_version =        '1.90.0'        # https://www.boost.org/
+local_Boost_version =        '1.90.0'        # https://www.boost.org/ - 1.92 gives issues with cpeCray.
 local_SCOTCH_version =       '6.1.3'         # https://gforge.inria.fr/projects/scotch/
 local_ParMETIS_version =     '4.0.3'         # https:/http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
 
 # Contrib packages
 local_MUMPS_version =        '5.9.1'         # https://mumps-solver.org/index.php?page=dwnld

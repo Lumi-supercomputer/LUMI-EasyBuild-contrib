@@ -15,9 +15,9 @@ local_HTSlib_version =       '1.24'          # https://github.com/samtools/htsli
 
 # Dependencies from the main software stack
 local_bzip2_version =        '1.0.8'         # http://www.bzip.org/downloads.html
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
-local_libdeflate_version =   '1.25'          # https://github.com/ebiggers/libdeflate/releases
-local_XZ_version =           '5.8.3'         # https://tukaani.org/xz/
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_libdeflate_version =   '1.26'          # https://github.com/ebiggers/libdeflate/releases
+local_XZ_version =           '5.8.4'         # https://tukaani.org/xz/
 
 name =    'HTSlib'
 version = local_HTSlib_version

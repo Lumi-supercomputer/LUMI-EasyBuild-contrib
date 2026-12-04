@@ -1,6 +1,6 @@
 #DOC MUMPS compiled with the multi-threaded LibSci libraries, as shared and static libraries.
 
-local_SCOTCH7_version =      '7.0.12'        # https://gforge.inria.fr/projects/scotch/
+local_SCOTCH7_version =      '7.0.18'        # https://gforge.inria.fr/projects/scotch/
 local_METIS_version =        '5.1.0'         # https:/http://glaros.dtc.umn.edu/gkhome/metis/metis/download
 
 local_MUMPS_version =        '5.9.1'         # https://mumps-solver.org/index.php?page=dwnld
