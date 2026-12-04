@@ -1,7 +1,7 @@
 # contributed by Luca Marsella (CSCS)
 # adapated for LUMI by Peter Larsson
 
-local_Perl_version =         '5.42.0'        # https://www.perl.org/get.html
+local_Perl_version =         '5.44.0'        # https://www.perl.org/get.html
 
 local_libxc6_version =       '6.2.2'         # https://gitlab.com/libxc/libxc/-/releases
 

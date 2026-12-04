@@ -2,7 +2,7 @@
 # Some adaptations by Kurt Lust (University of Antwerpen and LUMI consortium)
 easyblock = 'ConfigureMake'
 
-local_ELPA_version =         '2026.02.002'
+local_ELPA_version =         '2025.06.001'   # Moved to contrib
 
 name =           'ELPA'
 version =        local_ELPA_version

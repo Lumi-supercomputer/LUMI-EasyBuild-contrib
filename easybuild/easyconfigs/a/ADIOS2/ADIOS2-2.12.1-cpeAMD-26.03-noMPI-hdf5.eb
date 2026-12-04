@@ -5,10 +5,10 @@ easyblock = 'CMakeMake'
 
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 local_bzip2_version =        '1.0.8'         # http://www.bzip.org/downloads.html
-local_libpng_version =       '1.6.58'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
+local_libpng_version =       '1.6.59'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
 local_nlohmannjson_version = '3.12.0'        # https://github.com/nlohmann/json/releases
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
-local_SQLite_version =       '3.53.3'        # https://www.sqlite.org/
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_SQLite_version =       '3.54.1'        # https://www.sqlite.org/
 
 local_Blosc2_2_version =     '2.23.1'        # https://github.com/Blosc/c-blosc2/releases
 local_SZ_version =           '2.1.12.5'      # https://github.com/szcompressor/SZ/releases

@@ -6,7 +6,7 @@
 #
 easyblock = 'ConfigureMake'
 
-local_libpng_version =       '1.6.58'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
+local_libpng_version =       '1.6.59'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
 local_UDUNITS_version =      '2.2.28'        # https://artifacts.unidata.ucar.edu/service/rest/repository/browse/downloads-udunits/
 
 local_ncview_version =       '2.1.9'         # https://cirrus.ucsd.edu/~pierce/ncview/

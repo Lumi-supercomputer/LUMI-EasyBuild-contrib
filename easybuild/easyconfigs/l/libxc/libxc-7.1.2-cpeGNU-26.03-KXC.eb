@@ -2,7 +2,7 @@
 # adapted for LUMI by Peter Larsson
 # enable calculation of the 3rd derivatives of energy
 
-local_Perl_version =         '5.42.0'        # https://www.perl.org/get.html
+local_Perl_version =         '5.44.0'        # https://www.perl.org/get.html
 
 easyblock = 'CMakeMake'
 

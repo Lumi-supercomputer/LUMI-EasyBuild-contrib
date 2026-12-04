@@ -1,6 +1,6 @@
 easyblock = 'ConfigureMake'
 
-local_Perl_version =         '5.42.0'        # https://www.perl.org/get.html
+local_Perl_version =         '5.44.0'        # https://www.perl.org/get.html
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 
 local_HTSlib_version =       '1.24'          # https://github.com/samtools/htslib/releases

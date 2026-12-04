@@ -3,7 +3,7 @@ easyblock = 'CMakeMake'
 
 # Central software stack deps
 local_ParMETIS_version =     '4.0.3'         # https:/http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download
-local_SCOTCH7_version =      '7.0.12'        # https://gforge.inria.fr/projects/scotch/
+local_SCOTCH7_version =      '7.0.18'        # https://gforge.inria.fr/projects/scotch/
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 # Contrib packages
 local_zfp_version =          '1.0.1'         # https://github.com/LLNL/zfp/releases

@@ -3,8 +3,8 @@ easyblock = 'CMakeMake'
 local_Blosc2_version =       '3.2.3'         # https://github.com/Blosc/c-blosc2/releases
 
 # Central stack dependencies
-local_lz4_version =          '1.10.0'        # https://github.com/lz4/lz4/releases
-local_zstd_version =         '1.5.7'         # https://github.com/facebook/zstd/releases
+local_lz4_version =          '1.11.1'        # https://github.com/lz4/lz4/releases
+local_zstd_version =         '1.6.0'         # https://github.com/facebook/zstd/releases
 
 # User-installable dependencies
 local_zfp_version =          '1.0.1'         # https://github.com/LLNL/zfp/releases

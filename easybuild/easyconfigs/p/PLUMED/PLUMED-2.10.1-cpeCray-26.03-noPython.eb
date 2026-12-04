@@ -10,7 +10,7 @@ easyblock = 'ConfigureMake'
 
 local_crayfftw_version =     '3.3.10.11'
 
-local_Boost_version =        '1.90.0'        # https://www.boost.org/
+local_Boost_version =        '1.90.0'        # https://www.boost.org/ - 1.92 gives issues with cpeCray.
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 
 local_PLUMED2_10_version =   '2.10.1'        # https://github.com/plumed/plumed2/releases

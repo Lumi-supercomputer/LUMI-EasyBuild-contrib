@@ -5,16 +5,16 @@
 easyblock = 'CMakeMake'
 
 # Central stack
-local_FFmpeg_version =       '8.1.1'         # https://ffmpeg.org/download.html#releases
-local_libjpegturbo_version = '3.2.0'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
-local_libpng_version =       '1.6.58'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
-local_zstd_version =         '1.5.7'         # https://github.com/facebook/zstd/releases
+local_FFmpeg_version =       '9.1'           # https://ffmpeg.org/download.html#releases
+local_libjpegturbo_version = '3.2.1'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
+local_libpng_version =       '1.6.59'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
+local_zstd_version =         '1.6.0'         # https://github.com/facebook/zstd/releases
 local_GSL_version =          '2.8'           # https://ftp.gnu.org/gnu/gsl/
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 local_gzip_version =         '1.14'          # https://ftp.gnu.org/gnu/gzip/
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
-local_PCRE2_version =        '10.47'         # https://github.com/PCRE2Project/pcre2/releases  # Not yet in EB 2025a when checked for installation
-local_libxml2_version =      '2.15.3'        # http://xmlsoft.org/sources/
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_PCRE2_version =        '10.49'         # https://github.com/PCRE2Project/pcre2/releases  # Not yet in EB 2025a when checked for installation
+local_libxml2_version =      '2.15.4'        # http://xmlsoft.org/sources/
 local_Eigen3_version =       '3.4.0'         # https://gitlab.com/libeigen/eigen/-/releases, LAMMPS needs Eigen 3.x.
 
 # User-installable

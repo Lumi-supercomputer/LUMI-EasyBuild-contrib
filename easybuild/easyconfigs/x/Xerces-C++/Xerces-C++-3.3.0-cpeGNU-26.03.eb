@@ -1,6 +1,6 @@
 easyblock = 'CMakeMake'
 
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
 
 local_Xerces_version =       '3.3.0'         # https://xerces.apache.org/xerces-c/releases.html
 
