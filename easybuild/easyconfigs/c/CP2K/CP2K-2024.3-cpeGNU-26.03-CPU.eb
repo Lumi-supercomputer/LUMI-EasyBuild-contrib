@@ -66,7 +66,7 @@ deps = [
     ('libvori',     local_libvori_version),
     ('libxc',       local_libxc6_version),
     ('libxsmm',     local_libxsmm1_version),
-    ('spglib',      local_spglib_version),
+    ('spglib',      local_spglib_version,      '-OpenMP'),
     ('PLUMED',      local_PLUMED2_9_version,   '-noPython'),
 ]
 

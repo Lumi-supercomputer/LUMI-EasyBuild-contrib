@@ -100,7 +100,7 @@ easyconfigs:
   - libvori-220621-cpeGNU-26.03.eb
   - libxc-6.2.2-cpeGNU-26.03.eb
   - libxsmm-1.17-cpeGNU-26.03.eb
-  - spglib-2.7.0-cpeGNU-26.03.eb
+  - spglib-2.7.0-cpeGNU-26.03-OpenMP.eb
   - COSMA-2.6.6-cpeGNU-26.03-CPU.eb
   - PLUMED-2.9.5-cpeGNU-26.03-noPython.eb
   - CP2K-2024.3-cpeGNU-26.03-CPU.eb
@@ -211,7 +211,7 @@ easyconfigs:
   - libdap-3.21.1-cpeGNU-26.03.eb
   - libdap-3.21.1-cpeCray-26.03.eb
 # libdap was used in NCO but have trouble with it in 26.03 and 26.03
-  - Java-25.0.4+7.eb
+  - Java-25.0.5.1+2.eb
   - Java-25.eb
   - ANTLR-2.7.7-cpeGNU-26.03-cray-python3.12.eb
   - ANTLR-2.7.7-cpeCray-26.03-cray-python3.12.eb
@@ -332,6 +332,10 @@ easyconfigs:
   - SLEPc-3.23.3-cpeGNU-26.03-OpenMP-CPU-forYambo.eb
   - Yambo-5.3.0-cpeGNU-26.03-SLEPc-double.eb
 #
+# Zoltan
+#
+  - Zoltan-3.901-cpeGNU-26.03.eb
+#
 ################################################################################
 #
 # EPICURE contributions and updates of previous contributions
@@ -388,4 +392,5 @@ easyconfigs:
   - mctc-lib-0.5.2-cpeGNU-26.03.eb
   - DFTD4-4.2.0-cpeGNU-26.03.eb
   - libxc-7.1.2-cpeGNU-26.03-NoFHC.eb
-  - Wannier90-4.0.1-cpeGNU-26.03-MPI.eb
+  - Wannier90-4.0.1-cpeGNU-26.03-OpenMP-MPI.eb
+# - VASP-6.6.1-cpeGNU-26.03.eb
