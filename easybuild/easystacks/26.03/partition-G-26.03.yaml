@@ -56,8 +56,14 @@ easyconfigs:
   - Blosc2-3.2.3-cpeGNU-26.03.eb
   - Blosc2-3.2.3-cpeCray-26.03.eb
 #
+
+# ELPA
+#
+  - ELPA-2026.02.002-cpeCray-26.03-rocm.eb
+#
 # GROMACS
 #
+  - HeFFTe-2.4.1-cpeAMD-26.03-rocm.eb
   - AdaptiveCpp-25.10.0-cpeAMD-26.03-rocm.eb
   - GROMACS-2026.3-cpeAMD-26.03-HeFFTe-rocm-sycl.eb
   - GROMACS-2026.3-cpeAMD-26.03-HeFFTe-rocm-hip.eb

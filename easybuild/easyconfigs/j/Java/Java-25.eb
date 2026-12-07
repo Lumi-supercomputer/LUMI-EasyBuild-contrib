@@ -2,7 +2,7 @@
 #DOC! available in all regular partitions.
 easyblock = 'ModuleRC'
 
-local_java_fullversion = '25.0.4+7'
+local_java_fullversion = '25.0.5.1+2'
 
 name =    'Java'
 version = '25'
