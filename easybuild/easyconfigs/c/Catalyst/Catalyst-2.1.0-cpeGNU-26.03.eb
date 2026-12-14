@@ -1,3 +1,6 @@
+#DOC Download often fails, it looks like a manual download from
+#DOC `https://gitlab.kitware.com/paraview/catalyst/-/archive/v2.1.0/catalyst-v2.1.0.tar.bz2`
+#DOC may be necessary. This may be due to anti-AI-scraper restrictions.
 easyblock = 'CMakeMake'
 
 local_Conduit_version =      '0.9.7'         # https://github.com/LLNL/conduit/releases
@@ -36,7 +39,7 @@ software_license_urls = ['https://gitlab.kitware.com/paraview/catalyst/-/blob/ma
 toolchain = {'name': 'cpeGNU', 'version': '26.03'}
 toolchain_opts = {'pic': True, 'usempi': True}
 
-# https://gitlab.kitware.com/paraview/catalyst/-/archive/v2.1.0/catalyst-v2.1.0.tar.bz2?ref_type=tags
+# https://gitlab.kitware.com/paraview/catalyst/-/archive/v2.1.0/catalyst-v2.1.0.tar.bz2
 source_urls = [('https://gitlab.kitware.com/paraview/catalyst/-/archive/v%(version)s/')]
 sources =     [('catalyst-v%(version)s.tar.bz2')]
 checksums =   ['d01829f602e3828364b0a5f23b821c8fa95f049959b9d1c1d07375193fdcbe6d']
