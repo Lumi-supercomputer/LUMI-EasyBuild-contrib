@@ -133,6 +133,7 @@ easyconfigs:
 #
 # Elk
 #
+# eb libxc-7.0.0-cpeGNU-26.03-FHC.eb Wannier90-3.1.0-cpeGNU-26.03.eb Elk-10.3.12-cpeGNU-26.03.eb Elk-11.0.2-cpeGNU-26.03.eb
   - libxc-7.0.0-cpeGNU-26.03-FHC.eb
   - Wannier90-3.1.0-cpeGNU-26.03.eb
   - Elk-10.3.12-cpeGNU-26.03.eb
@@ -140,16 +141,19 @@ easyconfigs:
 #
 # feh (image viewer)
 #
+# eb libexif-0.6.26-cpeGNU-26.03.eb Imlib2-1.12.6-cpeGNU-26.03.eb feh-3.12.2-cpeGNU-26.03.eb
   - libexif-0.6.26-cpeGNU-26.03.eb
   - Imlib2-1.12.6-cpeGNU-26.03.eb
   - feh-3.12.2-cpeGNU-26.03.eb
 #
 # fpocket
 #
+# eb fpocket-4.2.3-cpeGNU-26.03.eb
   - fpocket-4.2.3-cpeGNU-26.03.eb
 #
 # GDAL
 #
+# eb HDF-4.2.16-2-cpeGNU-26.03.eb GEOS-3.14.1-cpeGNU-26.03.eb Xerces-C++-3.3.0-cpeGNU-26.03.eb SWIG-4.4.1-cpeGNU-26.03.eb GDAL-3.13.2-cpeGNU-26.03-noPython.eb GDAL-3.13.2-cpeGNU-26.03-cray-python-3.12.12.eb
   - HDF-4.2.16-2-cpeGNU-26.03.eb
   - GEOS-3.14.1-cpeGNU-26.03.eb
   - Xerces-C++-3.3.0-cpeGNU-26.03.eb
@@ -168,6 +172,7 @@ easyconfigs:
 # Testing may fail on the TDS as LAMMPS downloads packages in
 # the background. We've tried to eliminate those downloads though.
 #
+# eb SZ-2.1.12.5-cpeGNU-26.03-hdf5-parallel.eb SZ3-3.3.2-cpeGNU-26.03-hdf5-parallel.eb Blosc2-2.23.1-cpeGNU-26.03.eb zfp-1.0.1-cpeGNU-26.03.eb OpenPGM-5.2.122-cpeGNU-26.03.eb libsodium-1.0.22-cpeGNU-26.03.eb ZeroMQ-4.3.5-cpeGNU-26.03.eb yaml-cpp-0.9.0-cpeGNU-26.03.eb ADIOS2-2.12.1-cpeGNU-26.03-MPI-hdf5-parallel.eb PLUMED-2.7.6-cpeGNU-26.03-noPython.eb ScaFaCoS-1.0.4-cpeGNU-26.03-forLAMMPS.eb Voro++-0.4.6-cpeGNU-26.03.eb LAMMPS-22Jul2025_update4-cpeGNU-26.03-CPU.eb
   - SZ-2.1.12.5-cpeGNU-26.03-hdf5-parallel.eb
   - SZ3-3.3.2-cpeGNU-26.03-hdf5-parallel.eb
   - Blosc2-2.23.1-cpeGNU-26.03.eb
@@ -219,8 +224,8 @@ easyconfigs:
   - ESMF-8.9.1-cpeGNU-26.03-MPI-PIO.eb
   - ESMF-8.9.1-cpeCray-26.03-noMPI.eb
   - ESMF-8.9.1-cpeCray-26.03-MPI-PIO.eb
-  - NCO-5.3.9-cpeGNU-26.03.eb
-  #- NCO-5.3.9-cpeCray-26.03.eb. # Still issues with GSL?
+  #- NCO-5.3.9-cpeGNU-26.03.eb   # Not clear why this does not build on the TDS. It passed the checksum test.
+  #- NCO-5.3.9-cpeCray-26.03.eb  # Still issues with GSL?
 #
 # ncview
 #
@@ -380,8 +385,8 @@ easyconfigs:
   - Tcl-8.6.18-cpeGNU-26.03.eb
   - Charm++-8.0.0-cpeGNU-26.03-mpi-crayshasta.eb
   - NAMD-3.0.3-cpeGNU-26.03-mpi-crayshasta.eb
-  - Charm++-8.0.0-cpeGNU-26.03-ofi-crayshasta.eb
-  - NAMD-3.0.3-cpeGNU-26.03-ofi-crayshasta.eb
+  #- Charm++-8.0.0-cpeGNU-26.03-ofi-crayshasta.eb # Does not build on the TDS
+  #- NAMD-3.0.3-cpeGNU-26.03-ofi-crayshasta.eb    # Cannot be built as dependency does not build.
 #
 # VASP
 # Partly skipped for now
