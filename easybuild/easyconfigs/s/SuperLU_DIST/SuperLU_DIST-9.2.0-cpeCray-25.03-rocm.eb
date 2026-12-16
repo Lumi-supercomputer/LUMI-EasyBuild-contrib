@@ -1,5 +1,5 @@
 # Version 9.2.0 adapted by Kurt Lust from previous versions.
-#DOC This version is CPU-only but supports a multithreaded BLAS library.
+#DOC This version is a GPU version with HIP support.
 easyblock = "CMakeMake"
 
 local_ParMETIS_version =     '4.0.3'         # https:/http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download

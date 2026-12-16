@@ -51,6 +51,12 @@
 -   The cpeCray version actually needed `-DXSDK_ENABLE_Fortran=FALSE` to build.
 
 
+### Version 9.2.0 for cpeGNU 25.03 and cpeCray 25.03 with HIP support
+
+-   The EasyConfigs differ from the CPU version only in the configure options and
+    changes in the sanity checks.
+
+
 ### Version 9.2.1 for cpe for 26.03
 
 -   Almost straightforward port of the 9.2.0 recipe for 25.03, but had to take into
