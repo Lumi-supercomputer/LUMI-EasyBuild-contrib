@@ -1,6 +1,6 @@
 easyblock = 'ConfigureMake'
 
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
 local_file_version =         '5.48'          # ftp://ftp.astron.com/pub/file/ (not yet in EB 2025a when checking)
 
 local_libexif_version =      '0.6.26'        # https://github.com/libexif/libexif/releases

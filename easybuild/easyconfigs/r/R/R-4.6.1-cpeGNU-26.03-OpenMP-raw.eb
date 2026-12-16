@@ -6,18 +6,18 @@ version_suffix = '-OpenMP-raw'
 
 # Dependencies from the central stack
 local_bzip2_version =        '1.0.8'         # http://www.bzip.org/downloads.html
-local_cairo_version =        '1.18.4'        # https://www.cairographics.org/
-local_cURL_version =         '8.21.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
+local_cairo_version =        '1.18.6'        # https://www.cairographics.org/
+local_cURL_version =         '8.23.0'        # https://curl.haxx.se/download/ - Newer than 2026.1?
 local_gzip_version =         '1.14'          # https://ftp.gnu.org/gnu/gzip/
-local_libjpegturbo_version = '3.2.0'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
-local_libpng_version =       '1.6.58'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
-local_libreadline_version =  '8.3.3'         # https://ftp.gnu.org/pub/gnu/readline/, also look at the patches
+local_libjpegturbo_version = '3.2.1'         # https://github.com/libjpeg-turbo/libjpeg-turbo/releases
+local_libpng_version =       '1.6.59'        # http://www.libpng.org/pub/png/libpng.html (Not yet in EB 2025a when checking)
+local_libreadline_version =  '8.3.6'         # https://ftp.gnu.org/pub/gnu/readline/, also look at the patches
 local_libtiff_version =      '4.7.2'         # https://download.osgeo.org/libtiff/
 local_ncurses_version =      '6.6'           # https://ftp.gnu.org/pub/gnu/ncurses/
-local_Pango_version =        '1.57.1'        # http://ftp.gnome.org/pub/GNOME/sources/pango/
-local_PCRE2_version =        '10.47'         # https://github.com/PCRE2Project/pcre2/releases  # Not yet in EB 2025a when checked for installation
-local_Tk_version =           '9.0.4'         # https://tcl.tk/
-local_XZ_version =           '5.8.3'         # https://tukaani.org/xz/
+local_Pango_version =        '1.58.2'        # http://ftp.gnome.org/pub/GNOME/sources/pango/
+local_PCRE2_version =        '10.49'         # https://github.com/PCRE2Project/pcre2/releases  # Not yet in EB 2025a when checked for installation
+local_Tk_version =           '9.1.0'         # https://tcl.tk/
+local_XZ_version =           '5.8.4'         # https://tukaani.org/xz/
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 
 # Contrib deps

@@ -1,13 +1,13 @@
-#DOC MUMPS compiled with the multi-threaded LibSci libraries, as shared and static libraries.
+#DOC MUMPS compiled with the multi-threaded LibSci libraries, as a static library only for now.
 
-local_SCOTCH7_version =      '7.0.12'        # https://gforge.inria.fr/projects/scotch/
+local_SCOTCH7_version =      '7.0.18'        # https://gforge.inria.fr/projects/scotch/
 local_METIS_version =        '5.1.0'         # https:/http://glaros.dtc.umn.edu/gkhome/metis/metis/download
 
 local_MUMPS_version =        '5.9.1'         # https://mumps-solver.org/index.php?page=dwnld
 
 name =           'MUMPS'
 version =        local_MUMPS_version
-version_suffix = '-OpenMP-METIS-idx32-fp32'
+version_suffix = '-OpenMP-METIS-idx32-fp64'
 
 homepage = 'https://graal.ens-lyon.fr/MUMPS/'
 
@@ -20,9 +20,6 @@ MUMPS stands for MUltifrontal Massively Parallel sparse direct Solver.
 
 Both static and shared libraries are provided. This version is compiled 
 with the multi-threaded LibSci libraries.
-
-This version is built with METIS with 32 bit indices and floats to be
-consistent among dependencies of PETSc.
 """
 
 doc_urls = [
@@ -36,7 +33,7 @@ source_urls = ['http://mumps-solver.org/']
 sources = ['%(name)s_%(version)s.tar.gz']
 
 checksums = [
-    {'MUMPS_%(version)s.tar.gz'             : '659c9b57646b5a003ac618baa1faf9dd2044e46c732b3daaccbc7158003e1b46'},
+    {'MUMPS_%(version)s.tar.gz' : '659c9b57646b5a003ac618baa1faf9dd2044e46c732b3daaccbc7158003e1b46'},
 ]
 
 build_deps = [
@@ -45,7 +42,7 @@ build_deps = [
 
 deps = [
     ('SCOTCH', local_SCOTCH7_version),
-    ('METIS',  local_METIS_version,   '-idx32-fp32'), # To be consistent for all PETSc deps.
+    ('METIS',  local_METIS_version,   '-idx32-fp64'),
 ]
 
 max_parallel = 1

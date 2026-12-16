@@ -1,7 +1,7 @@
 easyblock = 'ConfigureMake'
 
-local_libxml2_version =      '2.15.3'        # http://xmlsoft.org/sources/
-local_SQLite_version =       '3.53.3'        # https://www.sqlite.org/
+local_libxml2_version =      '2.15.4'        # http://xmlsoft.org/sources/
+local_SQLite_version =       '3.54.1'        # https://www.sqlite.org/
 local_zlib_version =         '2.3.3'         # https://github.com/zlib-ng/zlib-ng/releases
 
 local_cares_version =        '1.34.8'        # https://github.com/c-ares/c-ares/releases

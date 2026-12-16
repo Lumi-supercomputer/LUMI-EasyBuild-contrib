@@ -3,7 +3,7 @@
 easyblock = 'EB_Java'
 
 name =        'Java'
-version =     '25.0.4+7'
+version =     '25.0.5.1+2'
 
 local_version = version.split('+')[0]
 local_build =   version.split('+')[1]
@@ -26,7 +26,7 @@ doc_urls = [
 
 toolchain = SYSTEM
 
-# https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-jdk_x64_linux_hotspot_25.0.4_7.tar.gz
+# https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz
 local_tarball = f'OpenJDK{local_version_major}U-jdk_x64_linux_hotspot_{local_version}_{local_build}.tar.gz'
 
 # Using the Adoptium Eclipse Temurin builds, recommended by https://whichjdk.com/#distributions
@@ -36,7 +36,7 @@ sources = [local_tarball]
 
 checksums = [
     {
-        local_tarball: 'e58fcdcd637b25c03ca84cbbcefc70d11efb8f4b4cbd05decc9f661769d77f94',
+        local_tarball: '760f91b22c3efc9bd1b64ff950598231be82928cc807e30691a0e7a2995a62c0',
     }
 ]
 

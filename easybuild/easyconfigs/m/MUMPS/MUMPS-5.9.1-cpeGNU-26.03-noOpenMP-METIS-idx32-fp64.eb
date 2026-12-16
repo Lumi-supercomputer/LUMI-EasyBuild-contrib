@@ -1,13 +1,14 @@
-#DOC MUMPS compiled with the multi-threaded LibSci libraries, as a static library only for now.
+#DOC MUMPS compiled with the single-threaded LibSci libraries, as a static library only for now.
 
-local_SCOTCH7_version =      '7.0.12'        # https://gforge.inria.fr/projects/scotch/
+
+local_SCOTCH7_version =      '7.0.18'        # https://gforge.inria.fr/projects/scotch/
 local_METIS_version =        '5.1.0'         # https:/http://glaros.dtc.umn.edu/gkhome/metis/metis/download
 
 local_MUMPS_version =        '5.9.1'         # https://mumps-solver.org/index.php?page=dwnld
 
 name =           'MUMPS'
 version =        local_MUMPS_version
-version_suffix = '-OpenMP-METIS-idx32-fp64'
+version_suffix = '-noOpenMP-METIS-idx32-fp64'
 
 homepage = 'https://graal.ens-lyon.fr/MUMPS/'
 
@@ -18,8 +19,8 @@ whatis = [
 description = """
 MUMPS stands for MUltifrontal Massively Parallel sparse direct Solver.
 
-Both static and shared libraries are provided. This version is compiled 
-with the multi-threaded LibSci libraries.
+Both static and shared libraries are provided. This version is using the
+single-threaded LibSci.
 """
 
 doc_urls = [
@@ -27,7 +28,7 @@ doc_urls = [
 ]
 
 toolchain = {'name': 'cpeGNU', 'version': '26.03'}
-toolchain_opts = {'pic': True, 'usempi': True, 'openmp': True, 'gfortran9-compat': True}
+toolchain_opts = {'pic': True, 'usempi': True, 'openmp': False, 'gfortran9-compat': True}
 
 source_urls = ['http://mumps-solver.org/']
 sources = ['%(name)s_%(version)s.tar.gz']
