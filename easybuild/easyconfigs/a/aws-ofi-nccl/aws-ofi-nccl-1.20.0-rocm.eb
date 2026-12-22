@@ -1,6 +1,4 @@
 easyblock = 'ConfigureMake'
-#DOC This EasyConfig is meant to be used in the ccpe/26.03 container on LUMI before
-#DOC the January 2027 system update and may need changes after that update.
 
 name = 'aws-ofi-nccl'
 version = '1.20.0'
@@ -37,8 +35,8 @@ sources = [{
 }]
 
 dependencies = [
-    ('rocm/7.0.3', EXTERNAL_MODULE),
-    ('libfabric',  EXTERNAL_MODULE), # Cray branch
+    ('rocm/7.2.4', EXTERNAL_MODULE),
+    ('libfabric/2.3.1', EXTERNAL_MODULE), 
 ]
 
 preconfigopts = ' ./autogen.sh && '
@@ -46,6 +44,9 @@ configopts = (
     ' CC=gcc-14 CXX=g++-14 '
     ' --with-libfabric=/opt/cray/libfabric/$(pkg-config --modversion libfabric) '
     ' --with-rocm=${ROCM_PATH} '
+    ' --with-mpi=/opt/cray/pe/lib64 '
+    ' --disable-platform-aws '
+    ' --without-gdrcopy '
 )
 
 sanity_check_paths = {
